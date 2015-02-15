@@ -1,4 +1,4 @@
-'''NESCent Hackathon on Population Genetics in R'''
+<center>'''NESCent Hackathon on Population Genetics in R'''</center>
 
 ==Synopsis==
 
