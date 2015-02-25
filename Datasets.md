@@ -1,7 +1,7 @@
 ## Genetic marker data
 
 #### Cattle breed microsatellites
-* name: microbov
+* name: **microbov**
 * source: package [adegenet](http://adegenet.r-forge.r-project.org/)
 * size: 704 genotypes, 30 microsatellites, 373 alleles
 
@@ -13,7 +13,7 @@ microbov
 ```
 
 #### Cat colonies in Nancy (France)
-* name: nancycats
+* name: **nancycats**
 * source: package [adegenet](http://adegenet.r-forge.r-project.org/)
 * size: 237 genotypes, 9 microsatellites, 108 alleles
 
@@ -25,7 +25,7 @@ nancycats
 ```
 
 #### Extended HGDP-CEPH panel (Human microsatellites)
-* name: eHGDP
+* name: **eHGDP**
 * source: package [adegenet](http://adegenet.r-forge.r-project.org/)
 * size: 1350 genotypes, 378 microsatellites, 8170 alleles
 
