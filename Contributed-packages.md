@@ -29,10 +29,9 @@ library("adegenet")
 - **maintainer:** Zhian N. Kamvar and Niklaus J Grünwald
 
 
-## your package's name here
-- **title:** 
-- **development page:** 
-- **maintainer:** 
-
+## OutFLANK
+- **title:** *poppr*, an R package for performing Fst-outlier tests based on inferred distribution of neutral Fst.
+- **development page:** https://github.com/whitlock/OutFLANK
+- **maintainer:** Michael C Whitlock and Katie Lotterhos
 
 
