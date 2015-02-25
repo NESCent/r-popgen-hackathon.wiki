@@ -47,8 +47,12 @@ The hackathon is slated to take place March 16-20, 2015 at NESCent in Durham, No
 * [http://ape-package.ird.fr/pegas.html pegas home page] with a doc describing the data classes, and a doc on how to read data files in various formats, including VCF
 * [http://ape-package.ird.fr/ ape home page] with a short description of coalescentMCMC
 * [http://cran.r-project.org/web/packages/PopGenome/index.html PopGenome] An efficient swiss army-knife for population genomic analyses in R
+* [http://adegenet.r-forge.r-project.org/ adegenet] a package for the analysis of genetic data
 
 === Other tools and projects ===
 
 * [http://snpeff.sourceforge.net/ SnpEff]: Genetic variant annotation and effect prediction toolbox.
 * [http://vcftools.sourceforge.net/ VCFtools]:
+
+=== Development pages of packages involved in the Hackathon ===
+* [https://github.com/thibautjombart/adegenet adegenet on github]
