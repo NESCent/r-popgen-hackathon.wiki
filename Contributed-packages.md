@@ -24,7 +24,7 @@ library("adegenet")
 
 
 ## poppr
-- **title:** *poppr*, an R package for genetic analysis of populations with mixed (clonal/sexual) reproduction
+- **title:** *poppr*, An R package for genetic analysis of populations with mixed (clonal/sexual) reproduction
 - **development page:** https://github.com/grunwaldlab/poppr
 - **maintainer:** Zhian N. Kamvar and Niklaus J Grünwald
 
@@ -32,6 +32,6 @@ library("adegenet")
 ## OutFLANK
 - **title:** *OutFLANK*, an R package for performing Fst-outlier tests based on inferred distribution of neutral Fst.
 - **development page:** https://github.com/whitlock/OutFLANK
-- **maintainer:** Michael C Whitlock and Katie Lotterhos
+- **maintainer:** Michael C Whitlock and Katie E Lotterhos
 
 
