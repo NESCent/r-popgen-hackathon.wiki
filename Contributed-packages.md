@@ -28,7 +28,8 @@ library("adegenet")
 - **development page:** https://github.com/grunwaldlab/poppr
 - **maintainer:** Zhian N. Kamvar and Niklaus J. Grünwald
 
-Installation:
+#### Installation:
+
 Maintenance version (bug fixes and minor improvements):
 ```r
 devtools::install_github("grunwaldlab/poppr")
