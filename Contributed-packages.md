@@ -28,6 +28,16 @@ library("adegenet")
 - **development page:** https://github.com/grunwaldlab/poppr
 - **maintainer:** Zhian N. Kamvar and Niklaus J Grünwald
 
+### Installation:
+#### Maintenance version (bug fixes and minor improvements):
+```r
+devtools::install_github("grunwaldlab/poppr")
+``` 
+#### Development version (potentially major changes/improvements. Might be unstable):
+```r
+devtools::install_github("grunwaldlab/poppr@devel")
+```
+
 
 ## OutFLANK
 - **title:** *OutFLANK*, an R package for performing Fst-outlier tests based on inferred distribution of neutral Fst.
