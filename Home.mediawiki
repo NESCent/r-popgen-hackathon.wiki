@@ -2,7 +2,7 @@
 
 This is the home page of the wiki.
 Other pages include:
-* [Contributed packages]
+* [https://github.com/NESCent/r-popgen-hackathon/wiki/Contributed-packages Contributed packages]
 
 ==Synopsis==
 
