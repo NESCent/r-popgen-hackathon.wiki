@@ -29,11 +29,11 @@ library("adegenet")
 - **maintainer:** Zhian N. Kamvar and Niklaus J Grünwald
 
 ### Installation:
-#### Maintenance version (bug fixes and minor improvements):
+Maintenance version (bug fixes and minor improvements):
 ```r
 devtools::install_github("grunwaldlab/poppr")
 ``` 
-#### Development version (potentially major changes/improvements. Might be unstable):
+Development version (potentially major changes/improvements. Might be unstable):
 ```r
 devtools::install_github("grunwaldlab/poppr@devel")
 ```
