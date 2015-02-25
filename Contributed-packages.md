@@ -23,6 +23,11 @@ library("adegenet")
 - **maintainer:** 
 
 
+## poppr
+- **title:** *poppr*, An R package for genetic analysis of populations with mixed (clonal/sexual) reproduction
+- **development page:** https://github.com/grunwaldlab/poppr
+- **maintainer:** Zhian N. Kamvar and Niklaus J Grünwald
+
 
 ## your package's name here
 - **title:** 
