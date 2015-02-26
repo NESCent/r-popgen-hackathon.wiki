@@ -35,3 +35,8 @@ library(adegenet)
 data(eHGDP)
 eHGDP
 ```
+
+####Landscape genomic data for loblolly pine (Pinus taeda L.)
+* source:website of Andrew Eckert: http://eckertdata.blogspot.fr/
+*size: 550 trees in 94 counties;  1730 SNPs
+*Other data: Spatial coordinates and environmental data in each county
