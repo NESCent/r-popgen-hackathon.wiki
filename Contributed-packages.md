@@ -18,9 +18,21 @@ library("adegenet")
 
 
 ## ape
-- **title:** 
-- **development page:** 
-- **maintainer:** 
+- **title:** analysis of phylogenetics and evolution
+- **development page:** http://ape-package.ird.fr/
+- **maintainer:** Emmanuel Paradis
+
+
+## pegas
+- **title:** population and evolutionary genetic analysis system
+- **development page:** https://github.com/emmanuelparadis/pegas
+- **maintainer:** Emmanuel Paradis
+
+
+## coalescentMCMC
+- **title:** MCMC Algorithms for the Coalescent
+- **development page:** https://github.com/emmanuelparadis/coalescentMCMC
+- **maintainer:** Emmanuel Paradis
 
 
 ## poppr
