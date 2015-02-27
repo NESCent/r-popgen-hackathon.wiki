@@ -1,3 +1,5 @@
+The list of R packages from which developers participate in the hackathon or are contributing otherwise.
+
 ## adegenet
 - **title:** *adegenet*: a R Package for the Multivariate Analysis of Genetic Markers
 - **development page:** https://github.com/thibautjombart/adegenet
