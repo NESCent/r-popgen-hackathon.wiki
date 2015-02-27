@@ -7,3 +7,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Stéphanie Manel, [Centre d'Ecologie Fonctionnelle et Evolutive, Montpellier] (http://www.cefe.cnrs.fr/fr/), [Ecole Pratique des Hautes Etudes] (http://www.ephe.fr/), [@smanel] (https://github.com/smanel) on Github 
 * Emmanuel Paradis, [Institut des Sciences de l'Évolution, Montpellier] (http://www.isem.univ-montp2.fr/), [@emmanuelparadis] (https://github.com/emmanuelparadis) on Github 
 * Niklaus Grünwald, Plant Pathologist in Corvallis, OR; [@Lab](http://grunwaldlab.cgrb.oregonstate.edu/), [@twitter](http://twitter.com/PhytophthoraLab), [@github] (https://github.com/grunwald)
+* Daren Card, PhD Student at U. Texas Arlington ([Castoe Lab] (http://www.snakegenomics.org/CastoeLab/Castoe_Lab_Home.html), [@github] (https://github.com/darencard), [@twitter] (https://twitter.com/darencard), [@personal] (http://darencard.net)
