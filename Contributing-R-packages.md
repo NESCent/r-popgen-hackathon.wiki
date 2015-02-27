@@ -60,3 +60,7 @@ devtools::install_github("grunwaldlab/poppr@devel")
 - **maintainer:** Michael C Whitlock and Katie E Lotterhos
 
 
+## phangorn
+- **title:** Phylogenetic Analysis in R: Estimation of phylogenetic trees and networks using Maximum Likelihood, Maximum Parsimony, distance methods and Hadamard conjugation.
+- **development page:** https://github.com/KlausVigo/phangorn
+- **maintainer:** Klaus Schliep
