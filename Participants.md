@@ -11,3 +11,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Klaus Schliep, Revell Lab, University of Massachusetts Boston, [@github] (https://github.com/KlausVigo),  [@twitter] (https://twitter.com/Klaus_Schlp), [@phangorn] (http://cran.r-project.org/web/packages/phangorn/index.html) 
 * Michelle DePrenger-Levin, Research Associate at Denver Botanic Gardens, (http://www.botanicgardens.org/science/plant-fungi/meet-our-scientists), [@github] (https://github.com/MichelleDBG)
+* Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
