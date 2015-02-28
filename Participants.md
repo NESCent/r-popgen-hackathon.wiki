@@ -13,3 +13,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Michelle DePrenger-Levin, Research Associate at Denver Botanic Gardens, (http://www.botanicgardens.org/science/plant-fungi/meet-our-scientists), [@github] (https://github.com/MichelleDBG)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
 * Rebecca Harris, PhD Student at University of Washington ([Leaché Lab] (http://faculty.washington.edu/leache/wordpress/)), [@github] (https://github.com/rebzzy), [@personal] (http://www.rebzharris.com)
+* Eric Archer, [Marine Mammal Genetics Group, Southwest Fisheries Science Center] (https://swfsc.noaa.gov/contentblock.aspx?Division=PRD&id=1228&ParentMenuId=229), [@github] (https://github.com/ericarcher), [@email] (eric.archer@noaa.gov)
