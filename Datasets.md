@@ -36,20 +36,20 @@ data(eHGDP)
 eHGDP
 ```
 
-#### Landscape genomic data for loblolly pine (Pinus taeda L.)
+#### Landscape genomic data for loblolly pine (Pinus taeda L.) (SNP)
 * source: website of Andrew Eckert: (http://eckertdata.blogspot.fr/)
 * size: 550 trees in 94 counties;  1730 SNPs
 * other data: Spatial coordinates and environmental data in each county
 
-#### Alpine plants in the European Alps
+#### Alpine plants in the European Alps (AFLP)
 * source: dryad (http://datadryad.org/resource/doi:10.5061/dryad.f3rk4)
 * size: 27 species; total of 9039 individuals geo-localized in  3063 locations;  5377 AFLPs 
 * other data: Spatial coordinates available in  Dryad  ; environmental data  (S. Manel)
 *references: Gugerli et al. (2008) PPES; Taberlet et al. (2012) Ecol Letters ; Meirmans et al. (2011) Mol Ecol
 
-#### Genomic of Medicago truncatula
+#### Genomic of Medicago truncatula (SNP)
 * source: (http://www.medicagohapmap.org/)
 * size: 262 Medicago truncatula accessions; SNPs
 * Reference: Yoder et al. 2014 Genetics
-* Comments: To organize if we need them
+* Comments: to organize if we use them
  
