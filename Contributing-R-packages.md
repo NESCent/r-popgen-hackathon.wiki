@@ -64,3 +64,9 @@ devtools::install_github("grunwaldlab/poppr@devel")
 - **title:** Phylogenetic Analysis in R: Estimation of phylogenetic trees and networks using Maximum Likelihood, Maximum Parsimony, distance methods and Hadamard conjugation.
 - **development page:** https://github.com/KlausVigo/phangorn
 - **maintainer:** Klaus Schliep
+
+
+## strataG
+- **title:** Summaries and Population Structure Analyses of Haplotypic and Genotypic Data
+- **development page:** https://github.com/EricArcher/strataG
+- **maintainer:** Eric Archer [email](mailto:eric.archer@noaa.gov)
