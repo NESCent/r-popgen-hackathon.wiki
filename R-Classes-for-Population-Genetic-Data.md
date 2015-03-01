@@ -19,6 +19,8 @@ Class (package) | Strengths | Weaknesses
 | | all levels of ploidy | assumes bi-allelic loci |
 **genclone** (poppr) | stores population metadata (`@hierarchy` slot); users don't have keep track of multiple objects for the same data | inherits genind object; all the same weaknesses plus slightly more memory |
 | | stores multilocus genotype definitions (`@mlg` slot) for clonal populations | |
+**genambig** (polysat) | stores microsatellite data with ambiguous ploidy | does not handle any other data type |
+| | exports to genpop objects | cannot easily be transferred to any other object |
 **other** | | |
 
 
