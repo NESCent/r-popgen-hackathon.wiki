@@ -14,7 +14,7 @@ Class (package) | Strengths | Weaknesses
 **genind** (adegenet) | stores allelic frequencies; ideal for multivariate analyses | requires more memory |
 | | additional slots for individula data | less efficient to compute frequencies |
 **genpop** (adegenet) | equivalent to genind at group level; ideal for multivariate analysis | requires more memory |
-**genlight** | stores binary SNPs using bit-level coding; very memory efficient | more computationally intensive to handle; less functionalities |
+**genlight (adegenet) ** | stores binary SNPs using bit-level coding; very memory efficient | more computationally intensive to handle; less functionalities |
 **other** | | |
 **other** | | |
 
