@@ -33,7 +33,7 @@ Participation is by invitation only and has been arranged through an open [http:
 == Organization ==
 
 '''Organizing Committee'''
-* Thibaut Jombart, [http://lappland.io Hilmar Lapp], Stéphanie Manel, Emmanuel Paradis, Bastian Pfeifer, Greg Warnes
+* [http://sites.google.com/site/thibautjombart/ Thibaut Jombart], [http://lappland.io Hilmar Lapp], Stéphanie Manel, Emmanuel Paradis, Bastian Pfeifer, Greg Warnes
 * [http://www.hsph.harvard.edu/carey/ Vince Carey], a core developer of [http://www.bioconductor.org Bioconductor], has agreed to serve in an advisory role during the planning phase of the event.
 
 '''Logistics and Schedule'''
