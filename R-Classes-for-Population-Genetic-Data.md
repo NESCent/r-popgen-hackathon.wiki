@@ -21,6 +21,10 @@ Class (package) | Strengths | Weaknesses
 | | stores multilocus genotype definitions (`@mlg` slot) for clonal populations | |
 **genambig** (polysat) | stores microsatellite data with ambiguous ploidy | does not handle any other data type |
 | | exports to genpop objects | cannot easily be transferred to any other object |
+**phyDat** (phangorn) | very general inspired by R `data.frame`, `factor` and `contrasts`, can contain any discrete data type; nucleotides, amino acids and codons have some more support | designed having phylogenetic analysis in mind; requires alignments, where all sequences have same length 
+| | can be converted to and from `DNAbin` objects (`as.DNAbin` / `as.phyDat`) | |
+| | a few generic functions work on it: `c`, `unique`, `subset` and utility functions `baseFreq`, `allSitePattern`, etc. | data are not necessarily very memory efficient (as integer + contrast matrix), but stores only unique site patterns and their weights (as double) |
+| | "efficient" maximum likelihood, maximum parsimony and distance functions in phangorn | |
 **other** | | |
 
 
