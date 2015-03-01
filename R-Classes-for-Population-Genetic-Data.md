@@ -12,10 +12,13 @@ Class (package) | Strengths | Weaknesses
 | | any kind of individual data can be associated in the data frame | |
 | | efficient to compute genotype and allele frequencies | |
 **genind** (adegenet) | stores allelic frequencies; ideal for multivariate analyses | requires more memory |
-| | additional slots for individula data | less efficient to compute frequencies |
+| | additional slots for individual data | less efficient to compute frequencies |
+| | all levels of ploidy | |
 **genpop** (adegenet) | equivalent to genind at group level; ideal for multivariate analysis | requires more memory |
-**genlight (adegenet) ** | stores binary SNPs using bit-level coding; very memory efficient | more computationally intensive to handle; less functionalities |
-**other** | | |
+**genlight** (adegenet) | stores binary SNPs using bit-level coding; very memory efficient | more computationally intensive to handle; less functionalities |
+| | all levels of ploidy | assumes bi-allelic loci |
+**genclone** (poppr) | stores population metadata (`@hierarchy` slot); users don't have keep track of multiple objects for the same data | inherits genind object; all the same weaknesses plus slightly more memory |
+| | stores multilocus genotype definitions (`@mlg` slot) for clonal populations | |
 **other** | | |
 
 
