@@ -11,9 +11,10 @@ Class (package) | Strengths | Weaknesses
 | | genotypes can be phased | |
 | | any kind of individual data can be associated in the data frame | |
 | | efficient to compute genotype and allele frequencies | |
-**genind** (adegenet) | ideal for multivariate analyses | requires more memory |
+**genind** (adegenet) | stores allelic frequencies; ideal for multivariate analyses | requires more memory |
 | | additional slots for individula data | less efficient to compute frequencies |
-**other** | | |
+**genpop** (adegenet) | equivalent to genind at group level; ideal for multivariate analysis | requires more memory |
+**genlight** | stores binary SNPs using bit-level coding; very memory efficient | more computationally intensive to handle; less functionalities |
 **other** | | |
 **other** | | |
 
