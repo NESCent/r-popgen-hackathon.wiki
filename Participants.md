@@ -4,7 +4,7 @@ Please add your name, affiliation, link to Github profile, and any other social 
 
 * Hilmar Lapp, [NESCent](http://nescent.org) and [Center for Genomic and Computational Biology at Duke University](http://genome.duke.edu), [@hlapp](http://github.com/hlapp) on Github, [@hlapp](http://twitter.com/hlapp) on Twitter
 * Zhian Kamvar, Ph. D. Student with the Gr&uuml;nwald Lab at the [Dept. of Botany and Plant Pathology, Oregon State University](http://bpp.oregonstate.edu). [@zkamvar](https://github.com/zkamvar) on GitHub, [@zkamvar](http://twitter.com/zkamvar) on Twitter
-* Stéphanie Manel, [Centre d'Ecologie Fonctionnelle et Evolutive, Montpellier] (http://www.cefe.cnrs.fr/fr/), [Ecole Pratique des Hautes Etudes] (http://www.ephe.fr/), [@smanel] (https://github.com/smanel) on Github 
+* Stéphanie Manel, [Centre d'Ecologie Fonctionnelle et Evolutive, Montpellier] (http://www.cefe.cnrs.fr/fr/), [Ecole Pratique des Hautes Etudes] (http://www.ephe.fr/), [@smanel] (https://github.com/smanel) on Github, [@personal] (https://sites.google.com/site/stephaniemanel/home) 
 * Emmanuel Paradis, [Institut des Sciences de l'Évolution, Montpellier] (http://www.isem.univ-montp2.fr/), [@Github] (https://github.com/emmanuelparadis), [@Lab] (http://ape-package.ird.fr/ep), [@ape] (http://ape-package.ird.fr/) 
 * Niklaus Grünwald, Plant Pathologist in Corvallis, OR; [@Lab](http://grunwaldlab.cgrb.oregonstate.edu/), [@twitter](http://twitter.com/PhytophthoraLab), [@github] (https://github.com/grunwald)
 * Daren Card, PhD Student at U. Texas Arlington ([Castoe Lab] (http://www.snakegenomics.org/CastoeLab/Castoe_Lab_Home.html)), [@github] (https://github.com/darencard), [@twitter] (https://twitter.com/darencard), [@personal] (http://darencard.net)
