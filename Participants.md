@@ -18,3 +18,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Caitlin Collins, [Imperial College London Department of Infectious Disease Epidemiology], [@github] (https://github.com/caitiecollins). 
 * Sean Hoban, [National Institute for Mathematical and Biological Synthesis] (https://www.nimbios.org/), on campus of University of Tennessee, Knoxville, [@email] (mailto:shoban@utk.edu), [@github] (https://github.com/smhoban), [@twitter] (https://twitter.com/seanmhoban), [@personal] (https://sites.google.com/site/hoban3/)
 * George Shirreff [Imperial College, London, UK] (http://www.imperial.ac.uk/people/george.shirreff), [@email] (georgeshirreff@gmail.com), [@github] (https://github.com/georgeshirreff), [@twitter] (https://twitter.com/georgeshirreff)
+* Simone Coughlan, PhD Student at National University of Ireland Galway, [@github] (https://github.com/coughls), [@twitter] (https://twitter.com/coughls)
