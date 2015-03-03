@@ -7,7 +7,7 @@ Class (package) | Strengths | Weaknesses
 | | many `as.DNAbin` methods in ape (inc. from BioConductor) | |
 | | efficient functions in ape (`dist.dna`, `seg.sites`, `base.freq`, `read.FASTA`) and in pegas (`haplotype`) | |
 **loci** (pegas) | low memory usage | not really appropriate for some analyses (e.g., multivariate analyses)
-| | all levels of ploidy and any number of alleles | |
+| | all levels of ploidy and any number of alleles | needs to improve the treatment of NA's (especially when data are read with read.vcf() |
 | | genotypes can be phased | |
 | | any kind of individual data can be associated in the data frame | |
 | | efficient to compute genotype and allele frequencies | |
