@@ -37,3 +37,4 @@ Possible lines of action:
 
 - improve the efficiency of `loci2genind` and `genind2loci` in pegas
 - explain, in the targeted vignette, why it's useful to have different classes
+- consider methods data transfer between of several objects akin to `loci2genind`
