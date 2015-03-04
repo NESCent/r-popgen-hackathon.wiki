@@ -21,3 +21,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Simone Coughlan, PhD Student at National University of Ireland Galway, [@github] (https://github.com/coughls), [@twitter] (https://twitter.com/coughls)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
+* Julia Palacios, Postdoctoral Researcher Harvard University and Brown University, [@github] (https://github.com/JuliaPalacios)
