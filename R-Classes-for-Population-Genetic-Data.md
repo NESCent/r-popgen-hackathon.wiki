@@ -25,6 +25,10 @@ Class (package) | Strengths | Weaknesses
 | | can be converted to and from `DNAbin` objects (`as.DNAbin` / `as.phyDat`) | |
 | | a few generic functions work on it: `c`, `unique`, `subset` and utility functions `baseFreq`, `allSitePattern`, etc. | data are not necessarily very memory efficient (as integer + contrast matrix), but stores only unique site patterns and their weights (as double) |
 | | "efficient" maximum likelihood, maximum parsimony and distance functions in phangorn | |
+**gtype** (strataG) | a simple R `list` containing a `matrix` where the first column is a stratification scheme and columns afterward are either haplotypes or diploid loci. If haploid data, the `gtype` object can also contain a list of DNA sequences.| Can likely be made more efficient in terms of storage and preprocessing for other analytical routines in package |
+| | can be converted to `data.frame` or `matrix` with appropriate `as.` functions. | |
+| | has manipulation functions like `subset` which will select certain strata and/or loci, `merge` to combine mulitple `gtypes`, and `summary`. | |
+| | can create input files for Genepop, STRUCTURE, fastsimcoal, Arlequin, MEGA, and PHASE | |
 **other** | | |
 
 
