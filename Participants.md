@@ -22,4 +22,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
 * Julia Palacios, Postdoctoral Researcher at Harvard University and Brown University, [@github] (https://github.com/JuliaPalacios) [@email] (mailto: julia.pal.r@gmail.com)
-* Katie Lotterhos, Assistant Professor at Wake Forest University, [@github] (https://github.com/DrK-Lo) [@email] (mailto: lotterke@wfu.edu) [@DrK_Lo](https://twitter.com/drk_lo)
+* Katie Lotterhos, Assistant Professor at Wake Forest University, [@DrK-Lo] (https://github.com/DrK-Lo) on github, [@email] (mailto: lotterke@wfu.edu), [@DrK_Lo](https://twitter.com/drk_lo) on Twitter
