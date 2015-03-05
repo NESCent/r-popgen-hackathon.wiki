@@ -23,3 +23,4 @@ Please add your name, affiliation, link to Github profile, and any other social 
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
 * Julia Palacios, Postdoctoral Researcher at Harvard University and Brown University, [@github] (https://github.com/JuliaPalacios) [@email] (mailto: julia.pal.r@gmail.com)
 * Katie Lotterhos, Assistant Professor at Wake Forest University, [@DrK-Lo] (https://github.com/DrK-Lo) on github, [@email] (mailto: lotterke@wfu.edu), [@DrK_Lo](https://twitter.com/drk_lo) on Twitter
+* Thierry Gosselin, Postdoc [Université Laval, Québec] (http://www.ibis.ulaval.ca/), [@twitter] (http://twitter.com/thierrygosselin), [@github](http://github.com/thierrygosselin)
