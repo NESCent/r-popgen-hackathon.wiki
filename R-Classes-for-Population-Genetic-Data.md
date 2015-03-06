@@ -40,5 +40,6 @@ Possible lines of action:
 - consider methods data transfer between of several objects akin to `loci2genind`
 - improve `pegas::read.vcf`
  - recode some parts to be more efficient
- - give the possibility to select some loci without reading all the file
- - give the possibility to read the extra informations (e.g;, genotype likelihoods)
+ - give the possibility to select some loci without reading all the file (support for tabix?)
+ - give the possibility to read the extra informations (e.g, genotype likelihoods)
+ - support for BCF files?
