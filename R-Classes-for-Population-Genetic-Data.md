@@ -38,3 +38,7 @@ Possible lines of action:
 - improve the efficiency of `loci2genind` and `genind2loci` in pegas
 - explain, in the targeted vignette, why it's useful to have different classes
 - consider methods data transfer between of several objects akin to `loci2genind`
+- improve `pegas::read.vcf`
+ - recode some parts to be more efficient
+ - give the possibility to select some loci without reading all the file
+ - give the possibility to read the extra informations (e.g;, genotype likelihoods)
