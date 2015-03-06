@@ -53,3 +53,20 @@ eHGDP
 * Reference: Yoder et al. 2014 Genetics
 * Comments: to organize if we use them
  
+#### Bottlenose dolphin control region sequences and microsatellite loci
+* name: **dolph.seqs**, **dolph.msats**
+* source: package [strataG](https://github.com/EricArcher/strataG)
+* size: 136 aligned 402 bp sequences, 15 loci typed for 126 samples
+
+To access the data:
+```r
+library(strataG)
+data(dolph.seqs)
+data(dolph.msats)
+str(dolph.seqs)
+str(dolph.msats)
+
+# stratifications for individuals
+data(dolph.strata)
+str(dolph.strata)
+```
