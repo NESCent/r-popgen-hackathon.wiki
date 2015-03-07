@@ -1,4 +1,4 @@
-Please add your name, affiliation, link to Github profile, and any other social network or homepage links.
+_Please add your name, affiliation, link to Github profile, and any other social network or homepage links._
 
 ## Participants
 
