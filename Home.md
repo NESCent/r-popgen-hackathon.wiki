@@ -20,4 +20,4 @@
 ## Background and historical information
 
 * [Full description](Full-description)
-* [Call for Participation]
+* [Call for Participation](https://github.com/NESCent/r-popgen-hackathon/blob/master/Call-for-participation.md)
