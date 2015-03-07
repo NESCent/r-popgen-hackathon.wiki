@@ -2,7 +2,7 @@
 
 This is the home page of the wiki.
 Other pages include:
-* [https://github.com/NESCent/r-popgen-hackathon/wiki/Contributed-packages Contributed packages]
+* [https://github.com/NESCent/r-popgen-hackathon/wiki/Contributing-R-packages Contributing R packages]
 * [https://github.com/NESCent/r-popgen-hackathon/wiki/Datasets Datasets]
 * [https://github.com/NESCent/r-popgen-hackathon/wiki/R-Classes-for-Population-Genetic-Data R Classes for Population Genetic Data]
 
