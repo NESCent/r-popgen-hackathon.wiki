@@ -3,14 +3,15 @@ _Please add your name, affiliation, link to Github profile, and any other social
 ## Participants
 
 * Eric Archer, [Marine Mammal Genetics Group, Southwest Fisheries Science Center] (https://swfsc.noaa.gov/contentblock.aspx?Division=PRD&id=1228&ParentMenuId=229), [@github] (https://github.com/ericarcher), [@email](mailto:eric.archer@noaa.gov)
-* Daren Card, PhD Student at U. Texas Arlington ([Castoe Lab] (http://www.snakegenomics.org/CastoeLab/Castoe_Lab_Home.html)), [@github] (https://github.com/darencard), [@twitter] (https://twitter.com/darencard), [@personal] (http://darencard.net)
+* Daren Card, PhD Student at Univ. Texas Arlington ([Castoe Lab] (http://www.snakegenomics.org/CastoeLab/Castoe_Lab_Home.html)), [@github] (https://github.com/darencard), [@twitter] (https://twitter.com/darencard), [@personal] (http://darencard.net)
 * Caitlin Collins, [Imperial College London Department of Infectious Disease Epidemiology], [@github] (https://github.com/caitiecollins). 
 * Simone Coughlan, PhD Student at National University of Ireland Galway, [@github] (https://github.com/coughls), [@twitter] (https://twitter.com/coughls)
 * Michelle DePrenger-Levin, Research Associate at Denver Botanic Gardens, (http://www.botanicgardens.org/science/plant-fungi/meet-our-scientists), [@github] (https://github.com/MichelleDBG)
 * Christine Ewers-Saucedo, PhD candidate, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
-* Thierry Gosselin, Postdoc [Université Laval, Québec] (http://www.ibis.ulaval.ca/), [@twitter] (http://twitter.com/thierrygosselin), [@github](http://github.com/thierrygosselin)* Rebecca Harris, PhD Student at University of Washington ([Leaché Lab] (http://faculty.washington.edu/leache/wordpress/)), [@github] (https://github.com/rebzzy), [@personal] (http://www.rebzharris.com)
+* Thierry Gosselin, Postdoc [Université Laval, Québec] (http://www.ibis.ulaval.ca/), [@twitter] (http://twitter.com/thierrygosselin), [@github](http://github.com/thierrygosselin)
 * Niklaus Grünwald, Plant Pathologist in Corvallis, OR; [@Lab](http://grunwaldlab.cgrb.oregonstate.edu/), [@twitter](http://twitter.com/PhytophthoraLab), [@github] (https://github.com/grunwald)
+* Rebecca Harris, PhD Student at University of Washington ([Leaché Lab] (http://faculty.washington.edu/leache/wordpress/)), [@github] (https://github.com/rebzzy), [@personal] (http://www.rebzharris.com)
 * Sean Hoban, [National Institute for Mathematical and Biological Synthesis] (https://www.nimbios.org/), on campus of University of Tennessee, Knoxville, [@email] (mailto:shoban@utk.edu), [@github] (https://github.com/smhoban), [@twitter] (https://twitter.com/seanmhoban), [@personal] (https://sites.google.com/site/hoban3/)
 * Zhian Kamvar, Ph. D. Student with the Gr&uuml;nwald Lab at the [Dept. of Botany and Plant Pathology, Oregon State University](http://bpp.oregonstate.edu). [@zkamvar](https://github.com/zkamvar) on GitHub, [@zkamvar](http://twitter.com/zkamvar) on Twitter
 * Hilmar Lapp, [NESCent](http://nescent.org) and [Center for Genomic and Computational Biology at Duke University](http://genome.duke.edu), [@hlapp](http://github.com/hlapp) on Github, [@hlapp](http://twitter.com/hlapp) on Twitter
