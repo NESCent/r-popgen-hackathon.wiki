@@ -1,0 +1,11 @@
+_Software that not everyone may have installed, but that many if not most will need to use, and that thus should be installed in advance._
+
+## Software to be installed in advance
+
+* Git (Unix or Mac) or [Git/Bash](https://openhatch.org/missions/windows-setup/install-git-bash) (Windows)
+* Decent text editor
+* Latest version of R
+* R Packages:
+    * Population genetics & phylogenetics: ape, pegas, adegenet, genetics, hierfstat
+    * Plotting: ggplot2
+    * Using packages or versions not on CRAN: devtools
