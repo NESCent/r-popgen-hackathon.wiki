@@ -7,6 +7,7 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Caitlin Collins, [Imperial College London Department of Infectious Disease Epidemiology], [@github] (https://github.com/caitiecollins). 
 * Simone Coughlan, PhD Student at National University of Ireland Galway, [@github] (https://github.com/coughls), [@twitter] (https://twitter.com/coughls)
 * Michelle DePrenger-Levin, Research Associate at Denver Botanic Gardens, (http://www.botanicgardens.org/science/plant-fungi/meet-our-scientists), [@github] (https://github.com/MichelleDBG)
+* Christine Ewers-Saucedo, PhD candidate, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
 * Thierry Gosselin, Postdoc [Université Laval, Québec] (http://www.ibis.ulaval.ca/), [@twitter] (http://twitter.com/thierrygosselin), [@github](http://github.com/thierrygosselin)* Rebecca Harris, PhD Student at University of Washington ([Leaché Lab] (http://faculty.washington.edu/leache/wordpress/)), [@github] (https://github.com/rebzzy), [@personal] (http://www.rebzharris.com)
 * Niklaus Grünwald, Plant Pathologist in Corvallis, OR; [@Lab](http://grunwaldlab.cgrb.oregonstate.edu/), [@twitter](http://twitter.com/PhytophthoraLab), [@github] (https://github.com/grunwald)
@@ -23,4 +24,3 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
-* Christine Ewers-Saucedo, PhD candidate, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
