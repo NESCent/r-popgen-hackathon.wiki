@@ -23,4 +23,4 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
-* Christine Ewers-Saucedo, Graduate student, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
+* Christine Ewers-Saucedo, PhD candidate, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
