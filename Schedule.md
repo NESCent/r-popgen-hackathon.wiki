@@ -29,7 +29,7 @@ _12.30-2.00pm Lunch_
 * Initial leaders can pass on leadership.
 * Project pitches may be revised, merged, or abandoned.
 * What and who do you need for the project to be feasible? Projects may need much less than but should not require more than 4 days to achieve a critical mass of work.
-* Be either learning or contributing - [Law of Two Feet].(http://en.wikipedia.org/wiki/Open_Space_Technology#Law_of_two_feet)
+* Be either learning or contributing - [Law of Two Feet](http://en.wikipedia.org/wiki/Open_Space_Technology#Law_of_two_feet).
 
 3.00-3:30pm Formation of teams - [Open Space](http://en.wikipedia.org/wiki/Open_Space_Technology)
 * Revised set of project pitches.
