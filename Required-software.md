@@ -9,3 +9,7 @@ _Software that not everyone may have installed, but that many if not most will n
     * Population genetics & phylogenetics: ape, pegas, adegenet, genetics, hierfstat
     * Plotting: ggplot2
     * Using packages or versions not on CRAN: devtools
+* C compiler:
+    * For windows, install [Rtools](http://cran.r-project.org/bin/windows/Rtools/)
+    * For mac, install [XCode](https://developer.apple.com/xcode/)
+    * For linux, everything should be up and running.
