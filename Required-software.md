@@ -3,7 +3,8 @@ _Software that not everyone may have installed, but that many if not most will n
 ## Software to be installed in advance
 
 * Git (Unix or Mac) or [Git/Bash](https://openhatch.org/missions/windows-setup/install-git-bash) (Windows)
-* Decent text editor (TextWrangler works great on a Mac)
+* Decent text editor (TextWrangler works great on a Mac, Emacs + ESS, Rstudio)
+* LaTeX ([Miktex on windows](http://miktex.org/), package texlive on linux)
 * Latest version of R
 * R Packages:
     * Population genetics & phylogenetics: ape, pegas, adegenet, genetics, hierfstat
