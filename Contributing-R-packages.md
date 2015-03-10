@@ -72,6 +72,6 @@ devtools::install_github("grunwaldlab/poppr@devel")
 - **maintainer:** Eric Archer [email](mailto:eric.archer@noaa.gov)
 
 ## Hierfstat
--**Title:** Estimation and tests of hierarchical F-statistics
--**Development page:** http://www2.unil.ch/popgen/softwares/hierfstat.htm
+-**Title:** Estimation and tests of hierarchical F-statistics  
+-**Development page:** http://www2.unil.ch/popgen/softwares/hierfstat.htm  
 -**Maintainer:** Jerome Goudet
