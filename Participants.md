@@ -29,3 +29,4 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
 * Jerome Goudet [Dept Ecology Evolution, Lausanne, Switzerland ](http://www.unil.ch/dee/en/home/menuinst/research/group-goudet.html) | [@email](jerome.goudet@unil.ch) | [@twitter] (https://twitter.com/jgx65) | [@github] (https://github.com/jgx65) 
+* Margarita López-Uribe, Postdoc at North Carolina State University, [@email](mmlopezu@ncsu.edu), [@github] (https://github.com/mmlopezu)
