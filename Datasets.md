@@ -70,3 +70,12 @@ str(dolph.msats)
 data(dolph.strata)
 str(dolph.strata)
 ```
+
+### Simulated Data
+#### Landscape Range Expansion simulations of haploid SNPs adapting to an environmental cline
+* This is a subset of the simulations used from [Lotterhos and Whitlock 2015](http://onlinelibrary.wiley.com/doi/10.1111/mec.13100/abstract)
+* Datasets are from 4 demographic histories (Island model, isolation by distance, range expansion from 1 refuge, and range expansion from two refugia)
+* Consist of 9900 neutral SNPs and 100 selected SNPs 
+* The landscape was sampled in various ways: (30, 60, or 90 locations) and (6, 20, or 60 individuals per location)
+* https://github.com/DrK-Lo/2015LotterhosLandscapeSimsRandomData
+* (All simulations used in paper are in Dryad repository)
