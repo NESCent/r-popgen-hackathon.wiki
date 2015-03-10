@@ -27,4 +27,4 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
-* Jerome Goudet, Dept Ecology Evolution, Lausanne, Switzerland | Ressources:[website](http://www.unil.ch/dee/en/home/menuinst/research/group-goudet.html) | [@email](jerome.goudet@unil.ch) | [@twitter] (https://twitter.com/jgx65) | [@github] (https://github.com/jgx65) 
+* Jerome Goudet [Dept Ecology Evolution, Lausanne, Switzerland ](http://www.unil.ch/dee/en/home/menuinst/research/group-goudet.html) | [@email](jerome.goudet@unil.ch) | [@twitter] (https://twitter.com/jgx65) | [@github] (https://github.com/jgx65) 
