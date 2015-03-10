@@ -9,6 +9,7 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Michelle DePrenger-Levin, Research Associate at Denver Botanic Gardens, (http://www.botanicgardens.org/science/plant-fungi/meet-our-scientists), [@github] (https://github.com/MichelleDBG)
 * Christine Ewers-Saucedo, PhD candidate, University of Georgia, USA, [@github] (https://github.com/ewersSaucedo) [@twitter](https://twitter.com/ewers_saucedo)
 * Melissa Giresi, PhD Candidate at Texas A&M University, College Station campus,[mgiresi] (https://github.com/mgiresi) on github, [@DarwinsAquarium](http://twitter.com/DarwinsAquarium) on Twitter
+* Jerome Goudet [Dept Ecology Evolution, Lausanne, Switzerland ](http://www.unil.ch/dee/en/home/menuinst/research/group-goudet.html) | [@email](jerome.goudet@unil.ch) | [@twitter] (https://twitter.com/jgx65) | [@github] (https://github.com/jgx65) 
 * Thierry Gosselin, Postdoc [Université Laval, Québec] (http://www.ibis.ulaval.ca/), [@twitter] (http://twitter.com/thierrygosselin), [@github](http://github.com/thierrygosselin)
 * Niklaus Grünwald, Plant Pathologist in Corvallis, OR; [@Lab](http://grunwaldlab.cgrb.oregonstate.edu/), [@twitter](http://twitter.com/PhytophthoraLab), [@github] (https://github.com/grunwald)
 * Rebecca Harris, PhD Student at University of Washington ([Leaché Lab] (http://faculty.washington.edu/leache/wordpress/)), [@github] (https://github.com/rebzzy), [@personal] (http://www.rebzharris.com)
@@ -17,6 +18,7 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Zhian Kamvar, Ph. D. Student with the Gr&uuml;nwald Lab at the [Dept. of Botany and Plant Pathology, Oregon State University](http://bpp.oregonstate.edu). [@zkamvar](https://github.com/zkamvar) on GitHub, [@zkamvar](http://twitter.com/zkamvar) on Twitter
 * Hilmar Lapp, [NESCent](http://nescent.org) and [Center for Genomic and Computational Biology at Duke University](http://genome.duke.edu), [@hlapp](http://github.com/hlapp) on Github, [@hlapp](http://twitter.com/hlapp) on Twitter
 * Libby Liggins, [Institute of Natural and Mathematical Sciences, Massey University, Auckland, New Zealand] (https://www.massey.ac.nz/massey/learning/colleges/college-of-sciences/about/natural-sciences/natural-mathematical-sciences_home.cfm) and [Allan Wilson Centre for Molecular Ecology and Evolution] (http://www.allanwilsoncentre.ac.nz/), [@liblig] (https://github.com/liblig) on GitHub
+* Margarita López-Uribe, Postdoc at North Carolina State University, [@email](mmlopezu@ncsu.edu), [@github] (https://github.com/mmlopezu)
 * Katie Lotterhos, Assistant Professor at Wake Forest University, [@DrK-Lo] (https://github.com/DrK-Lo) on github, [@email] (mailto: lotterke@wfu.edu), [@DrK_Lo](https://twitter.com/drk_lo) on Twitter
 * Stéphanie Manel, [Centre d'Ecologie Fonctionnelle et Evolutive, Montpellier] (http://www.cefe.cnrs.fr/fr/), [Ecole Pratique des Hautes Etudes] (http://www.ephe.fr/), [@smanel] (https://github.com/smanel) on Github, [@personal] (https://sites.google.com/site/stephaniemanel/home) 
 * Julia Palacios, Postdoctoral Researcher at Harvard University and Brown University, [@github] (https://github.com/JuliaPalacios) [@email] (mailto: julia.pal.r@gmail.com)
@@ -28,5 +30,3 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
-* Jerome Goudet [Dept Ecology Evolution, Lausanne, Switzerland ](http://www.unil.ch/dee/en/home/menuinst/research/group-goudet.html) | [@email](jerome.goudet@unil.ch) | [@twitter] (https://twitter.com/jgx65) | [@github] (https://github.com/jgx65) 
-* Margarita López-Uribe, Postdoc at North Carolina State University, [@email](mmlopezu@ncsu.edu), [@github] (https://github.com/mmlopezu)
