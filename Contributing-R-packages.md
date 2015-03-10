@@ -70,3 +70,8 @@ devtools::install_github("grunwaldlab/poppr@devel")
 - **title:** Summaries and Population Structure Analyses of Haplotypic and Genotypic Data
 - **development page:** https://github.com/EricArcher/strataG
 - **maintainer:** Eric Archer [email](mailto:eric.archer@noaa.gov)
+
+## Hierfstat
+-**Title:** Estimation and tests of hierarchical F-statistics
+-**Development page:** http://www2.unil.ch/popgen/softwares/hierfstat.htm
+-**Maintainer:** Jerome Goudet
