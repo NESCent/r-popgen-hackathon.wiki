@@ -12,7 +12,7 @@ _10.15-10.45am Coffee Break_
 
 10.45-11.30am Opening talks
 * Stéphanie Manel
-* T.B.D.
+* Eric Archer
 * T.B.D.
  
 11.30-11.50am Target project ideation - [Open Space](http://en.wikipedia.org/wiki/Open_Space_Technology)
@@ -43,8 +43,9 @@ _5.30pm Shuttle(s) to hotel leave_
 
 ## Day 2
 
-Teams work on their self-determined schedule for coffee and lunch breaks. Coffee will be available at least 10.15-10.45am and 3.15-3.45pm. There are two fixed points: 
+Teams work on their self-determined schedule for coffee and lunch breaks. Coffee will be available at least 10.15-10.45am and 3.15-3.45pm. There are three fixed points: 
 
+* 12 - 1pm Thibaut Jombart: "**Towards an open-source, unified platform for disease outbreak analysis using R**" (seminar, bring your own lunch)
 * 2pm Standups - brief updates from each team on status, accomplishments, and roadblocks (if any)
 * 5.30pm Shuttle(s) to hotel leave
 
