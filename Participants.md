@@ -29,4 +29,4 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * George Shirreff [Imperial College, London, UK] (http://www.imperial.ac.uk/people/george.shirreff), [@email] (georgeshirreff@gmail.com), [@github] (https://github.com/georgeshirreff), [@twitter] (https://twitter.com/georgeshirreff)
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
-* Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157)
+* Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157) ,[@email](mailto: wallacewly@gmail.com)
