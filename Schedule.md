@@ -13,7 +13,7 @@ _10.15-10.45am Coffee Break_
 10.45-11.30am Opening talks
 * Stéphanie Manel
 * Eric Archer
-* T.B.D.
+* Michelle DePrenger-Levin
  
 11.30-11.50am Target project ideation - [Open Space](http://en.wikipedia.org/wiki/Open_Space_Technology)
 * Intro & Rules (<5 minutes)
