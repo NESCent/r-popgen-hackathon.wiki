@@ -76,3 +76,8 @@ devtools::install_github("grunwaldlab/poppr@devel")
 - **Title:** Estimation and tests of hierarchical F-statistics  
 - **Development page:** http://www2.unil.ch/popgen/softwares/hierfstat.htm  
 - **Maintainer:** Jerome Goudet
+
+## rmetasim
+- **Title:** Forward-time population-genetic simulations with complex demography   
+- **Development page:** https://github.com/stranda/rmetasim
+- **Maintainer:** Allan Strand
