@@ -2,6 +2,7 @@
 
 Members:
 * Christine Ewers-Saucedo (team lead)
+* Julia Palacios
 * _members go here_
 
 ## Goals
