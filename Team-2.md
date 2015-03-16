@@ -2,6 +2,7 @@
 
 Members:
 * Thibaut Jombart (team lead)
+* Emmanuel Paradis
 * _members go here_
 
 ## Goals
