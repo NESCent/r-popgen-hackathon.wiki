@@ -23,5 +23,6 @@ Some useful functions include:
 ### documenting your functions using *roxygen2*
 *roxygen2* is an awesome way to document a package. The basic idea is to embed the documentation of a function as annotation of the code, with specific tags indicating what part is documented. This can then be extracted automatically from the sources files to generate Rd files.
 This is best shown using an example:
+
 https://github.com/Hackout2/incidence/blob/master/R/plotIncidence.R
 
