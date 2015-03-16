@@ -21,7 +21,7 @@ _10.15-10.45am Coffee Break_
 
 11.50am-12.30pm First round of pitches - [Open Space](http://en.wikipedia.org/wiki/Open_Space_Technology)
 * Do: pitch, ask for or suggest clarifications, express support
-* Don't: question ideas, criticize
+* Don't: question ideas, criticize, unless it is about being in scope
 
 _12.30-2.00pm Lunch_
 
