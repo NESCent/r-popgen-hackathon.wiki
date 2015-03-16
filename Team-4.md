@@ -1,6 +1,7 @@
 # Identifying and visualizing outliers in multi-variate summary statistics space
 
 Members:
+* Katie Lotterhos (leader)
 * _members go here_
 
 ## Goals
