@@ -1,6 +1,7 @@
 # Streamlining VCF data flow
 
 Members:
+* Thibaut Jombart (team lead)
 * _members go here_
 
 ## Goals
