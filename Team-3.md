@@ -1,6 +1,7 @@
 # Use-cases and power-testing for integrating simulation with popgen analysis
 
 Members:
+* Allen Strand (team lead)
 * _members go here_
 
 ## Goals
