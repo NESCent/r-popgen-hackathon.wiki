@@ -1,7 +1,7 @@
 # Workflow vignette package
 
 Members:
-* Zhian Kamvar
+* Zhian Kamvar (team co-lead)
 * Hilmar Lapp
 
 ## Goals
