@@ -4,5 +4,7 @@ Members:
 * Zhian Kamvar
 * Hilmar Lapp
 
-Goals:
+## Goals
 * _goals go here_
+
+## Products
