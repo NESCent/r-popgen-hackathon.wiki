@@ -3,3 +3,6 @@
 Members:
 * Zhian Kamvar
 * Hilmar Lapp
+
+Goals:
+* _goals go here_
