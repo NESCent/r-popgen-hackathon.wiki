@@ -1,6 +1,7 @@
 # R package for calculating N<sub>e</sub> in different ways
 
 Members:
+* Christine Ewers-Saucedo (team lead)
 * _members go here_
 
 ## Goals
