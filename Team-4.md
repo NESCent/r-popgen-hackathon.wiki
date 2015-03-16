@@ -2,6 +2,8 @@
 
 Members:
 * Katie Lotterhos (team lead)
+* Sara Schaal
+* Daren Card
 * _members go here_
 
 ## Goals
