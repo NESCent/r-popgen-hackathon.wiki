@@ -2,6 +2,7 @@
 
 Members:
 * Zhian Kamvar (team co-lead)
+* Julia Palacios
 * Hilmar Lapp
 
 ## Goals
