@@ -4,7 +4,8 @@ R package development
 =====================
 ### some basics
 Some relevant material on R package development can be found from Hackout2: GRINDER's website:
-(https://sites.google.com/site/hackout2/developers-corner/developing-r-packages)
+
+https://sites.google.com/site/hackout2/developers-corner/developing-r-packages
 
 The part on the vignette and writing documentation is slightly outdated.
 
