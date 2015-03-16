@@ -3,7 +3,9 @@
 Members:
 * Thibaut Jombart (team lead)
 * Emmanuel Paradis
-* _members go here_
+* Klaus Schliep
+* _your name goes here_
+* _your name goes here_
 
 ## Goals
 * _goals go here_
