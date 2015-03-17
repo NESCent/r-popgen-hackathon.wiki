@@ -8,8 +8,11 @@ Members:
 ## Goals
 * _goals go here_
 
-## Products
+## Status
 
-Status: _Put status here._
+* Collecting which calculations can already be made using available packages, and from which input data.
+* Working also on functions that calculate N<sub>e</sub> not from the coalescent.
+ 
+## Products
 
 * _products go here_
