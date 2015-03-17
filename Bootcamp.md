@@ -26,3 +26,8 @@ This is best shown using an example:
 
 https://github.com/Hackout2/incidence/blob/master/R/plotIncidence.R
 
+Rmarkdown
+===========
+
+By now, you all should be familiar with markdown (as it's used to write in this repository). [Rmarkdown](http://rmarkdown.rstudio.com/) is a flavor of markdown that allows you to write and document R code in a reproducible and readable manner. To get started, you can read [Karl Broman's introduction](http://kbroman.org/knitr_knutshell/pages/Rmarkdown.html). For reference, Rstudio has also created [this handy cheat sheet](http://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf) for quick reference.
+
