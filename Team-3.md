@@ -7,8 +7,11 @@ Members:
 * Eric Archer
 * Libby Liggins
 * George Shirreff
+* Christian Parobek
+
 ## Goals
 _Goals_
+
 ## Products
 
 Status: _Put status here._
