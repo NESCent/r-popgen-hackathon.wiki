@@ -13,9 +13,9 @@ Members:
 
 ## Status
 
-* Reviewed what is available in R for working with VCF files. There is one package (popgenome), not very easy to use.
+* Reviewed what is available in R for working with VCF files. There is one package (`popgenome`), not very easy to use.
 * Feedback sought: how big will your data files be in 5 years from now?
-* Plan next to optimize geneind code to reduce memory consumption.
+* Plan next to optimize `geneind` code to reduce memory consumption.
 
 ## Products
 
