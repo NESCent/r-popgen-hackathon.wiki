@@ -3,7 +3,6 @@
 Members:
 * Allen Strand (team lead)
 * Michelle DePrenger-Levin
-* Simone Coughlan
 * _members go here_
 
 ## Goals
