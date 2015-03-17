@@ -10,6 +10,11 @@ Members:
 * Simone Coughlan
 
 ## Goals
-* _goals go here_
+* develop main page skeleton. (README, USERS.md, DEVS.md, users/ devs/ .travis.yml, Makefile)
+* User goals
+    *
+* Developer goals
+    *
+
 
 ## Products
