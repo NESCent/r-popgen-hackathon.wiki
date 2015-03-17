@@ -12,8 +12,12 @@ Members:
 ## Goals
 Create an R package that guides users through the workflow of implementing simulations in population genetics questions. Create accompanying documentation that outlines the questions that simulations can address and discusses issues relevant to choice of initial parameters, simulator type, execution, and summary metrics.
 
-## Products
+## Status
 
-Status: _established workflow_
+* Collected the kinds of things that people want to do with simulation.
+* [Simulation workflow outline](Team-3-(simulations)-Workflow-outline)
+* Feedback sought: [What would be good case studies for simulation workflow?](Case-studies-for-a-simulation-workflow)
+
+## Products
 
 * _products go here_
