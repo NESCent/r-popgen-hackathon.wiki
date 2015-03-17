@@ -27,5 +27,13 @@ Members:
 
 [Bioconductor](http://www.bioconductor.org) lists [common workflows](http://www.bioconductor.org/help/workflows/). These are populated by workflow documents written in [Rmarkdown](http://rmarkdown.rstudio.com/): [How to write a workflow vignette](http://master.bioconductor.org/developers/how-to/workflows/). These apparently are essentially Rmarkdown documents which are then compiled to HTML (see [RNAseq](http://master.bioconductor.org/developers/how-to/workflows/), user/pwd = readonly/readonly).
 
+## Status
+
+* Found out how Bioconductor does workflow vignettes. Will be following that concept.
+* Have directory structure. Subdirectories will have Rmd files, which will get rendered to HTML.
+* At the point of creating Makefile to automate rendering.
+* Developing spreadsheet of which packages are available / usable towards which biological use-case.
+* Community contribution would be through pull requests that comprise of Rmd files or changes. Will need basic documentation on how to contribute, but then should be very amenable community contribution.
+
 ## Products
 
