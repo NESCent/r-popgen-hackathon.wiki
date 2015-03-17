@@ -1,0 +1,1 @@
+Please add any type of power analysis, performance analysis, and null model construction that you might think would be useful to add to a simulation workflow in R
