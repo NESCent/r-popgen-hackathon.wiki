@@ -1,10 +1,12 @@
 # Use-cases and power-testing for integrating simulation with popgen analysis
 
 Members:
-* Allen Strand (team lead)
+* Allan Strand (team lead)
 * Michelle DePrenger-Levin
-* _members go here_
-
+* Sean Hoban
+* Eric Archer
+* Libby Liggins
+* George Shirreff
 ## Goals
 _Goals_
 ## Products
