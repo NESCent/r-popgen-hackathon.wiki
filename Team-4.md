@@ -5,7 +5,8 @@ Members:
 * Sara Schaal
 * Daren Card
 * Liuyang Wang
-* _members go here_
+* Caity Collins
+* Bob Verity
 
 ## Goals
 * _goals go here_
@@ -19,6 +20,6 @@ Members:
 
 ## Products
 
-Status: _Put status here._
+Status: We have a Github repository and skeleton package complete. 
 
 * _products go here_
