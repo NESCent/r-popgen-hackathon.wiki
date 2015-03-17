@@ -15,11 +15,12 @@ Members:
     * Introduction to R (very short)
     * Required packages and Software (booting)
     * Population genetics in R (the state of things)
-* Developer goals
+* Developer goals 
     * Current R packages available
     * Classes available
     * Writing S3 classes
     * Writing S4 classes
+* Utilize continuous integration with Makefile to create resulting markdown files (Hilmar and Zhian)
 
 
 ## Products
