@@ -26,6 +26,10 @@ This is best shown using an example:
 
 https://github.com/Hackout2/incidence/blob/master/R/plotIncidence.R
 
+
+also check
+http://r-pkgs.had.co.nz/
+
 Rmarkdown
 ===========
 
