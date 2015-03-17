@@ -5,6 +5,7 @@ Members:
 * Zhian Kamvar (team co-lead)
 * Julia Palacios
 * Hilmar Lapp
+* Nik Grunwald
 * _your name goes here_
 
 ## Goals
