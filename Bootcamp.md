@@ -45,7 +45,7 @@ Github includes a whole site devoted to [training classes, materials and resourc
 Cheat sheets
 ============
 
-* [Git (from Github)](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [Git](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) (from Github)
 * [Data Wrangling Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) by RStudio
 * [Rmarkdown Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf) by RStudio
 * [Package Development Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/03/devtools-cheatsheet.pdf) by RStudio
