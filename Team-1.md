@@ -1,6 +1,7 @@
 # Workflow vignette package
 
 Members:
+* Melissa Giresi (team co-lead)
 * Zhian Kamvar (team co-lead)
 * Julia Palacios
 * Hilmar Lapp
