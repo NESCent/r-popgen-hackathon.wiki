@@ -41,3 +41,11 @@ Git & Github
 A very good introductory lesson on Git is [Software Carpentry's Git Novice lesson](http://swcarpentry.github.io/git-novice/). It includes a [Git command and vocabulary reference](http://swcarpentry.github.io/git-novice/reference.html).
 
 Github includes a whole site devoted to [training classes, materials and resources](https://training.github.com/), including a nice [two-page cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf).
+
+Cheat sheets
+============
+
+* [Git (from Github)](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [Data Wrangling Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf) by RStudio
+* [Rmarkdown Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf) by RStudio
+* [Package Development Cheat Sheet](http://www.rstudio.com/wp-content/uploads/2015/03/devtools-cheatsheet.pdf) by RStudio
