@@ -6,7 +6,8 @@ Members:
 * Julia Palacios
 * Hilmar Lapp
 * Nik Grunwald
-* _your name goes here_
+* Stéphanie Manel
+* Simone Coughlan
 
 ## Goals
 * _goals go here_
