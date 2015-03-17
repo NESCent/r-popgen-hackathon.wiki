@@ -12,4 +12,4 @@
 8. assemble the summaries of the simulation reps into a 2 element list
  1. collection of the parameters driving the simulations (probably a data frame)
  2. collection of the output summary statistics (almost certainly a data frame)
-9. Summarize the data frame assembled in step 8.  The summarization function will depend on choices in step 1.  At a minimum, we will summarize power analyses, performance analyses, and null models.
+9. Summarize the data frame assembled in step 8.  The summary function will depend on choices in step 1.  At a minimum, we will summarize power analyses, performance analyses, and null models.
