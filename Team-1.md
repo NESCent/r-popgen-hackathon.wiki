@@ -11,11 +11,11 @@ Members:
 
 ## Goals
 * develop main page skeleton. (README, USERS.md, DEVS.md, users/ devs/ .travis.yml, Makefile)
-* User goals
+* Goals for Users as target audience
     * Introduction to R (very short)
     * Required packages and Software (booting)
     * Population genetics in R (the state of things)
-* Developer goals 
+* Goals for Developers as target audience 
     * Current R packages available
     * Classes available
     * Writing S3 classes
