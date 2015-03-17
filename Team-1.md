@@ -21,6 +21,7 @@ Members:
     * Writing S3 classes
     * Writing S4 classes
 * Utilize continuous integration with Makefile to create resulting markdown files (Hilmar and Zhian)
-
+* Name the repository
 
 ## Products
+
