@@ -7,10 +7,10 @@ Members:
 
 ## Goals
 * _Game plan_
-..*Gather the information needed for the project and make some decisions
+1. Gather the information needed for the project and make some decisions
 what simulators are available in R?
-..**Forward time:  rmetasim, MetaPopGen,
-..**coalescence:  coalsim, sim.coalescent
+..1. Forward time:  rmetasim, MetaPopGen,
+..*coalescence:  coalsim, sim.coalescent
 ..*what simulators do we want that are not present in R?
 ..**forward time: 
 ..**coalescent: ms (already an R wrapper called microsimr), fastsimcoal (already some wrappers in R, sounds like strataG is a good start) 
