@@ -1,1 +1,3 @@
 Please add any type of power analysis, performance analysis, and null model construction that you might think would be useful to add to a simulation workflow in R
+
+Example 1 (Sean): I wanted to compare the power of different sampling strategies (different number of markers and different number of samples) to detect a bottleneck using a simple statistic (M ratio).  So I wanted to, in the end, identify a sampling strategy with high power for this study, but not to waste sampling effort (not to sample too TOO much).  I used a simulation-based power analysis to test the sampling strategies.  I found that, for species with different sizes bottlenecks, very different sampling strategies were appropriate.
