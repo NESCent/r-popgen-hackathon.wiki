@@ -23,6 +23,20 @@ Members:
 * Utilize continuous integration with Makefile to create resulting markdown files (Hilmar and Zhian)
 * Name the repository
 
+## Biological questions
+*Basic population genetic : genetic diversity , HW tests, …
+*Genetic differentiation;  population based distances
+*Individual based distances
+*Landscape vs genetic data analysis 
+*Parentage analysis 
+*Inferring structure from individuals: detecting populations, detecting migrants, hybridization, .. 
+*Inferring migration rate and route of migration: historic rate of migration ; recent gene flow (parentage analysis (?)) 
+*Inferring demographic history: effective size, time of divergence, coalescence demographic scenarios (Christine!) 
+*Detecting the signal of selection : outlier detection method ; SNP/environment; Linkage disequilibrium methods; neutrality tests; 
+*Association study: SNP/phenotype  
+*	…
+
+
 ## Related work and resources
 
 [Bioconductor](http://www.bioconductor.org) lists [common workflows](http://www.bioconductor.org/help/workflows/). These are populated by workflow documents written in [Rmarkdown](http://rmarkdown.rstudio.com/): [How to write a workflow vignette](http://master.bioconductor.org/developers/how-to/workflows/). These apparently are essentially Rmarkdown documents which are then compiled to HTML (see [RNAseq](http://master.bioconductor.org/developers/how-to/workflows/), user/pwd = readonly/readonly).
