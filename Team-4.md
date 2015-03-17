@@ -4,6 +4,7 @@ Members:
 * Katie Lotterhos (team lead)
 * Sara Schaal
 * Daren Card
+* Liuyang Wang
 * _members go here_
 
 ## Goals
