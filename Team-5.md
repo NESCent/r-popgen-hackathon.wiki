@@ -11,8 +11,13 @@ Members:
 
 ## Status
 
-* Collecting which calculations can already be made using available packages, and from which input data.
+Day 2:
+* Collected which calculations can already be made using available packages, and from which input data.
 * Working also on functions that calculate N<sub>e</sub> not from the coalescent.
+
+Day 3:
+* Exploring and documenting more thoroughly what these functions do, and what thus needs to be done for this package.
+* Next step is documenting in the form of a vignette.
  
 ## Products
 
