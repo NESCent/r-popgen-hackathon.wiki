@@ -41,6 +41,7 @@ Members:
 ## Related work and resources
 
 [Bioconductor](http://www.bioconductor.org) lists [common workflows](http://www.bioconductor.org/help/workflows/). These are populated by workflow documents written in [Rmarkdown](http://rmarkdown.rstudio.com/): [How to write a workflow vignette](http://master.bioconductor.org/developers/how-to/workflows/). These apparently are essentially Rmarkdown documents which are then compiled to HTML (see [RNAseq](http://master.bioconductor.org/developers/how-to/workflows/), user/pwd = readonly/readonly).
+[R markdown cheatsheet](http://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
 
 ## Status
 
