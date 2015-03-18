@@ -7,7 +7,7 @@
  2. querying an uploaded dataset
  3. Special parameter: the simulation summary functions required to address the problem above
 5. construct the actual simulation inputs (no user input)
-6. run simulation rep
+6. run for 2 minutes, give progress report.  If user approves, start simulation reps
 7. analyze simulation rep with the simulation summary functions outlined above, based on a parameter choice, save the simulations or discard them
 8. assemble the summaries of the simulation reps into a 2 element list
  1. collection of the parameters driving the simulations (probably a data frame)
