@@ -11,6 +11,7 @@ Members:
 
 ## Goals
 * develop main page skeleton. (README, USERS.md, DEVS.md, users/ devs/ .travis.yml, Makefile)
+* Github repository for this project is [popgenInfo](https://github.com/NESCent/popgenInfo)
 * Goals for Users as target audience
     * Introduction to R (very short)
     * Required packages and Software (booting)
