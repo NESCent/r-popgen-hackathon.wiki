@@ -1,3 +1,5 @@
+Choice Power, Performance, Null, Inference
+
 Choosing simulator questions
 * marker type: any->coalescent; any but SNP->forward
 * population size: large->coalescent; small->forward
@@ -7,4 +9,26 @@ Choosing simulator questions
 * marker #: large or small->coalescent; small->forward
 * ploidy: haploid or diploid->coalescent; diploid->forward
 * computer capacity: any->coalescent; large->forward
-* 
+* time to complete: short->; long->forward
+
+Common parameters
+* #pops
+* vector of population sizes
+* vector of migration rates
+* marker types
+* # markers
+* mutation rate distance across loci
+* # samples per population
+
+Specific parameters: Coalescent
+* vector population growth rates
+* historical events (invasions, range expansions)
+* genetics (unlinked or linked in semi-user-specified manner)
+
+Specific parameters: Forward
+* extinction/ extirpation rates
+* demographies, r or k selected
+* initial allele frequencies per locus (derived from real data, derived from simulation, assume equal frequencies)
+*# generations
+*maximum population size
+* selfing
