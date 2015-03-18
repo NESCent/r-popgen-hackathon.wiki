@@ -13,10 +13,17 @@ Members:
 
 ## Status
 
+Day 1:
 * Collecting problems that need multi-variate summaries. Have several from people here at the event.
 * Feedback sought: data sets and problems needing Fst statistics. Especially sequence data.
 * Looking into Mahalanobis distance-methods, including the one implemented in `hclust` in R.
 * Created Github repo and package skeleton.
+
+Day 2:
+* Have now real and simulated datasets from which sites under selection and neutral sites can be drawn.
+* Have a working connection to shiny app.
+* Facing the challenge that the statistics from different methods can have vastly different variances.
+* Working on plots that can be reproduced in shiny.
 
 ## Products
 
