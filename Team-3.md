@@ -14,9 +14,15 @@ Create an R package that guides users through the workflow of implementing simul
 
 ## Status
 
+Day 1:
 * Collected the kinds of things that people want to do with simulation.
 * [Simulation workflow outline](Team-3-(simulations)-Workflow-outline)
 * Feedback sought: [What would be good case studies for simulation workflow?](Case-studies-for-a-simulation-workflow)
+
+Day 2:
+* Finalized components that would go into simulation workflow.
+* Determined which simulators we would need from users.
+* Creating a "decision tree" function now for suggesting best-suited simulator, skeleton coming together. 
 
 ## Products
 
