@@ -15,7 +15,7 @@ Members:
 
 * Reviewed what is available in R for working with VCF files. There is one package (`popgenome`), not very easy to use.
 * Feedback sought: how big will your data files be in 5 years from now? 
-   + my guess is 10^6 loci, on hundreds to thousands individuals (we are already at 10^5 loci, and sequencing costs keep falling) [jerome]
+   + my guess is $10^6$ loci, on hundreds to thousands individuals (we are already at $10^5$ loci, and sequencing costs keep falling) [jerome]
  
 * Plan next to optimize `geneind` code to reduce memory consumption.
 * Plan to interface `hierfstat`with `adegenet`and `pegas` by making use of the class `geneind` and `loci`
