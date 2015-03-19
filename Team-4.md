@@ -25,6 +25,11 @@ Day 2:
 * Facing the challenge that the statistics from different methods can have vastly different variances.
 * Working on plots that can be reproduced in shiny.
 
+Day 3:
+* Working on statistics angle of multivariate summary.
+* Lots of progress with Shiny app. Challenges with circular dependencies.
+* Some nice charts and plots in the works. Aiming to use `ggplot2`, however that makes huge objects by storing data internally. No easy solutions out there.
+
 ## Products
 
 Status: We have a Github repository and skeleton package complete. 
