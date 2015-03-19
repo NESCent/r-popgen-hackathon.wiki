@@ -18,6 +18,11 @@ Day 2:
 Day 3:
 * Exploring and documenting more thoroughly what these functions do, and what thus needs to be done for this package.
 * Next step is documenting in the form of a vignette.
+
+Day 4: 
+* Writing simulations for N<sub>e</sub> estimation.
+* Coming up against some technical challenges, mostly to do with laying out and building package.
+* Advice sought about best practices for programming functions operating on S4 classes.
  
 ## Products
 
