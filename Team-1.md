@@ -46,21 +46,21 @@ Members:
 
 ## Status
 
-Day 1:
+Day 2:
 * Found out how Bioconductor does workflow vignettes. Will be following that concept.
 * Have directory structure. Subdirectories will have Rmd files, which will get rendered to HTML.
 * At the point of creating Makefile to automate rendering.
 * Developing spreadsheet of which packages are available / usable towards which biological use-case.
 * Community contribution would be through pull requests that comprise of Rmd files or changes. Will need basic documentation on how to contribute, but then should be very amenable community contribution.
 
-Day 2:
+Day 3:
 * Working in a number of workflow vignettes written in Rmarkdown. Dividing this by type of input (starting) data.
 * Importing data in R will be next.
 * Wrapping this all into a website. Have spoken with Carl Boettiger about best ways to get this automated through Continuous Integration.
 * Documentation about how to contribute also coming along.
 * Some ideas but open question about how best to disseminate.
 
-Day 3:
+Day 4:
 * Achieved much better clarity on how the website will be organized.
 * Have 3 workflow vignettes nearly done. 4 more are in the works.
 * Have rendering pipeline in the form of locally working pipeline. Working on dockerizing and adding deployment step.
