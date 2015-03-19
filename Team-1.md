@@ -60,5 +60,13 @@ Day 2:
 * Documentation about how to contribute also coming along.
 * Some ideas but open question about how best to disseminate.
 
+Day 3:
+* Achieved much better clarity on how the website will be organized.
+* Have 3 workflow vignettes nearly done. 4 more are in the works.
+* Have rendering pipeline in the form of locally working pipeline. Working on dockerizing and adding deployment step.
+* Working with sequences in R has been quite challenging. Especially working with independent loci; difficult to read data in a generalizable manner.
+* Need suggestions how best to convert between data structures in R and related perspectives from package developers.
+* Also short workflows that involve multiple packages.
+
 ## Products
 
