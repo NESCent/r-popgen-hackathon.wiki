@@ -24,6 +24,12 @@ Day 2:
 * Determined which simulators we would need from users.
 * Creating a "decision tree" function now for suggesting best-suited simulator, skeleton coming together. 
 
+Day 3:
+* Building simulators, some in R and some external. Supporting both forward and backward simulation.
+* Working on the front end - gathering parameters from the user.
+* Also working on the tail end - handling different types of statistics with suitable tests.
+* Working on showing distributions.
+
 ## Products
 
 * _products go here_
