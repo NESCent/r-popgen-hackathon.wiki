@@ -14,17 +14,17 @@ Create an R package that guides users through the workflow of implementing simul
 
 ## Status
 
-Day 1:
+Day 2:
 * Collected the kinds of things that people want to do with simulation.
 * [Simulation workflow outline](Team-3-(simulations)-Workflow-outline)
 * Feedback sought: [What would be good case studies for simulation workflow?](Case-studies-for-a-simulation-workflow)
 
-Day 2:
+Day 3:
 * Finalized components that would go into simulation workflow.
 * Determined which simulators we would need from users.
 * Creating a "decision tree" function now for suggesting best-suited simulator, skeleton coming together. 
 
-Day 3:
+Day 4:
 * Building simulators, some in R and some external. Supporting both forward and backward simulation.
 * Working on the front end - gathering parameters from the user.
 * Also working on the tail end - handling different types of statistics with suitable tests.
