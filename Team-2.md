@@ -25,6 +25,11 @@ Day 2:
 * now looking into how data can be moved faster and more seamlessly into `hierfstat` from `adegenet`
 * Can perhaps also look into being compatible for individual-lacking VCF files? (Such as those from 1001 Arabidopsis genomes)
 
+Day 3:
+* Finalizing fast scanning and reading of VCF files. 1M loci in just a few seconds. Cleaning up code.
+* Simplified data structure in adegenet. May break some code that depended on earlier versions. Need help for testing. If you find problems, please file issue on Github.
+* Added function for genetic distances in `hierfstat`. Also discovered numeric type bug that is being fixed now. `hierfstat` is on Github now.
+
 ## Products
 
 * _products go here_
