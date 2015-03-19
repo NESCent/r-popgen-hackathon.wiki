@@ -8,6 +8,7 @@ Members:
 * Nik Grunwald
 * Stéphanie Manel
 * Simone Coughlan
+* Margarita López-Uribe
 
 ## Goals
 * develop main page skeleton. (README, USERS.md, DEVS.md, users/ devs/ .travis.yml, Makefile)
