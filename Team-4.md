@@ -10,6 +10,8 @@ Members:
 
 ## Goals
 * _goals go here_
+* To create a package for summarizing multivariate data that is a common product in population genetics analyses.
+* To construct a Shiny-based visualization medium for multivariate datasets.
 
 ## Status
 
@@ -34,4 +36,4 @@ Day 4:
 
 Status: We have a Github repository and skeleton package complete. 
 
-* _products go here_
+* R package "MINOTAUR" (still under development)
