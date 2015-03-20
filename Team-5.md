@@ -4,7 +4,7 @@ Members:
 * Christine Ewers-Saucedo (team lead)
 * Julia Palacios
 * Rebecca Harris
-* _members go here_
+* George Shirreff
 
 ## Goals
 * _goals go here_
