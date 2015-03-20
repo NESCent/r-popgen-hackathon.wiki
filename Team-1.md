@@ -68,5 +68,18 @@ Day 4:
 * Need suggestions how best to convert between data structures in R and related perspectives from package developers.
 * Also short workflows that involve multiple packages.
 
+Day 5 show-and-tell:
+
 ## Products
 
+* 4 workflow vignettes (awaiting posting to Github)
+* Automatic testing through Continuous Integration (using Circle-CI), including status badge. Every pull request is automatically tested and status is shown.
+
+## Plan for follow-up
+
+* Write Developer vignettes (Zhian)
+    - Intro
+    - List of basics
+    - How to write S4 and S3 classes, with `adegenet` and `strataG` as examples, respectively.
+* Table of Contents (Zhian)
+    - Fill out markdown files. (everyone else)
