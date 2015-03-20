@@ -72,7 +72,7 @@ Day 5 show-and-tell:
 
 ## Products
 
-* 4 workflow vignettes (awaiting posting to Github)
+* 6 workflow vignettes (all awaiting posting to Github).
 * Automatic testing through Continuous Integration (using Circle-CI), including status badge. Every pull request is automatically tested and status is shown.
 
 ## Plan for follow-up
