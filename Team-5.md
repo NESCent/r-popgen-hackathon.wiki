@@ -25,5 +25,7 @@ Day 4:
 * Advice sought about best practices for programming functions operating on S4 classes.
  
 ## Products
+Our package location: https://github.com/georgeshirreff/multiNe
+Our documentation and working files location: https://github.com/ewersSaucedo/EffSize_hackathon
 
 * _products go here_
