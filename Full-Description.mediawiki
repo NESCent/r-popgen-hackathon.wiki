@@ -58,3 +58,4 @@ The hackathon is slated to take place March 16-20, 2015 at NESCent in Durham, No
 
 === Development pages of packages involved in the Hackathon ===
 * [https://github.com/thibautjombart/adegenet adegenet on github]
+* [https://github.com/jgx65/hierfstat hierfstat on github]
