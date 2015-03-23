@@ -74,6 +74,8 @@ Day 5 show-and-tell:
     * Website is automatically rebuilt and deployed through [continuous integration](https://circleci.com/gh/NESCent/popgenInfo/tree/master) upon every commit to the `master` branch. Current status is indicated as a status badge: [![Circle CI](https://circleci.com/gh/NESCent/popgenInfo/tree/master.svg?style=svg)](https://circleci.com/gh/NESCent/popgenInfo/tree/master)
 * [Docker image](https://registry.hub.docker.com/u/hlapp/rpopgen/) for a reproducible and transparent software environment for population genetics in R. 
 * 6 workflow vignettes (4 still awaiting posting to Github).
+    1. [Population genetic statistics from sequence data](https://github.com/NESCent/popgenInfo/blob/master/use/SummarySequenceData.Rmd) ([HTML rendering](https://nescent.github.io/popgenInfo/SummarySequenceData.html))
+    2. [Population structure from sequence data](https://github.com/NESCent/popgenInfo/blob/master/use/PopDiffSequenceData.Rmd) ([HTML rendering](https://nescent.github.io/popgenInfo/PopDiffSequenceData.html))
 
 ## Plan for follow-up
 
