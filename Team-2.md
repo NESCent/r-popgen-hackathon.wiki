@@ -32,4 +32,10 @@ Day 4:
 
 ## Products
 
-* _products go here_
+New R packages:
+* [apex](https://github.com/thibautjombart/apex): Extension of the R package `ape` for multiple genes
+
+Updates to R packages:
+* [adegenet](https://github.com/thibautjombart/adegenet): R Package for the Multivariate Analysis of Genetic Markers
+* [hierfstat](https://github.com/jgx65/hierfstat): Estimation and tests of hierarchical F-statistics
+* [pegas](https://github.com/emmanuelparadis/pegas): Population and Evolutionary Genetics Analysis System
