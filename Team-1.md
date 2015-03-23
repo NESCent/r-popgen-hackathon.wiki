@@ -1,11 +1,9 @@
-# Workflow vignette package
+# Workflow vignette community website
 
 Members:
 * Melissa Giresi (team co-lead)
 * Zhian Kamvar (team co-lead)
-* Julia Palacios
 * Hilmar Lapp
-* Nik Grunwald
 * Stéphanie Manel
 * Simone Coughlan
 * Margarita López-Uribe
@@ -35,14 +33,11 @@ Members:
  * Inferring migration rate and route of migration: historic rate of migration ; recent gene flow (parentage analysis (?)) 
  * Inferring demographic history: effective size, time of divergence, coalescence demographic scenarios (Christine!) 
  * Detecting the signal of selection : outlier detection method ; SNP/environment; Linkage disequilibrium methods; neutrality tests; 
- * Association study: SNP/phenotype  
- *	…
-
+ * Association study: SNP/phenotype
 
 ## Related work and resources
 
 [Bioconductor](http://www.bioconductor.org) lists [common workflows](http://www.bioconductor.org/help/workflows/). These are populated by workflow documents written in [Rmarkdown](http://rmarkdown.rstudio.com/): [How to write a workflow vignette](http://master.bioconductor.org/developers/how-to/workflows/). These apparently are essentially Rmarkdown documents which are then compiled to HTML (see [RNAseq](http://master.bioconductor.org/developers/how-to/workflows/), user/pwd = readonly/readonly).
-[R markdown cheatsheet](http://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
 
 ## Status
 
@@ -72,8 +67,13 @@ Day 5 show-and-tell:
 
 ## Products
 
-* 6 workflow vignettes (all awaiting posting to Github).
-* Automatic testing through Continuous Integration (using Circle-CI), including status badge. Every pull request is automatically tested and status is shown.
+* [Community website](http://nescent.github.io/popgenInfo/)
+    * Hosted as Github Pages.
+    * [Source](http://github.com/NESCent/popgenInfo) is managed as a Github repository. Community contributions are through pull requests.
+    * Pull requests are automatically tested for successful rendering to HTML, and status is indicated on the pull request page (see NESCent/popgenInfo#14 for an example).
+    * Website is automatically rebuilt and deployed through [continuous integration](https://circleci.com/gh/NESCent/popgenInfo/tree/master) upon every commit to the `master` branch. Current status is indicated as a status badge: [![Circle CI](https://circleci.com/gh/NESCent/popgenInfo/tree/master.svg?style=svg)](https://circleci.com/gh/NESCent/popgenInfo/tree/master)
+* [Docker image](https://registry.hub.docker.com/u/hlapp/rpopgen/) for a reproducible and transparent software environment for population genetics in R. 
+* 6 workflow vignettes (4 still awaiting posting to Github).
 
 ## Plan for follow-up
 
