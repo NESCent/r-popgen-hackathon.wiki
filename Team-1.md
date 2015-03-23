@@ -78,6 +78,8 @@ Day 5 show-and-tell:
     2. [Population structure from sequence data](https://github.com/NESCent/popgenInfo/blob/master/use/PopDiffSequenceData.Rmd) ([HTML rendering](https://nescent.github.io/popgenInfo/PopDiffSequenceData.html))
     3. [Population genetic statistics from  SNP data] :coming soon
     4. [Population structure from SNP data]  : coming soon   
+    5. [Population genetic statistics from microsatellite data]  : coming soon   
+    6. [Population structure from microsatellite data]  : coming soon   
 
 ## Plan for follow-up
 
@@ -87,3 +89,5 @@ Day 5 show-and-tell:
     - How to write S4 and S3 classes, with `adegenet` and `strataG` as examples, respectively.
 * Table of Contents (Zhian)
     - Fill out markdown files. (everyone else)
+* Team will meet via google-hangouts on a bi-weekly (every two week basis) to discuss progress/issues
+    - Fill out availability on google-drive spreadsheet (everyone)
