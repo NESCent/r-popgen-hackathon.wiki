@@ -36,4 +36,4 @@ Day 4:
 
 Status: We have a Github repository and skeleton package complete. 
 
-* R package "MINOTAUR" (still under development)
+* [R package "MINOTAUR"](https://github.com/NESCent/MINOTAUR) (still under development)
