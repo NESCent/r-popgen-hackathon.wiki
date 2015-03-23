@@ -26,5 +26,5 @@ Day 4:
  
 ## Products
 
-* Our package location: https://github.com/georgeshirreff/multiNe
-* Our documentation and working files location: https://github.com/ewersSaucedo/EffSize_hackathon
+* [multiNe R package](https://github.com/georgeshirreff/multiNe)
+* [Documentation and working files](https://github.com/ewersSaucedo/EffSize_hackathon)
