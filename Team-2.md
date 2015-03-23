@@ -5,7 +5,6 @@ Members:
 * Emmanuel Paradis
 * Klaus Schliep
 * Jerome Goudet
-* _your name goes here_
 
 ## Goals
 * _goals go here_
