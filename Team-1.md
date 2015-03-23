@@ -76,6 +76,8 @@ Day 5 show-and-tell:
 * 6 workflow vignettes (4 still awaiting posting to Github).
     1. [Population genetic statistics from sequence data](https://github.com/NESCent/popgenInfo/blob/master/use/SummarySequenceData.Rmd) ([HTML rendering](https://nescent.github.io/popgenInfo/SummarySequenceData.html))
     2. [Population structure from sequence data](https://github.com/NESCent/popgenInfo/blob/master/use/PopDiffSequenceData.Rmd) ([HTML rendering](https://nescent.github.io/popgenInfo/PopDiffSequenceData.html))
+    3. [Population genetic statistics from  SNP data] :coming soon
+    4. [Population structure from SNP data]  : coming soon   
 
 ## Plan for follow-up
 
