@@ -4,6 +4,14 @@
 
 ## Important pages and links
 
+### Teams
+
+* [Team 1](Team-1): [Workflow vignette community website](http://github.com/NESCent/popgenInfo)
+* [Team 2](Team-2): Streamlining VCF data flow
+* [Team 3](Team-3): Integrating simulation with popgen analysis
+* [Team 4](Team-4): Identifying and visualizing outliers in multi-variate summary statistics space
+* [Team 5](Team-5): R package for calculating N<sub>e</sub> in different ways
+
 ### Who, where, when
 
 * [Logistics](Logistics)
