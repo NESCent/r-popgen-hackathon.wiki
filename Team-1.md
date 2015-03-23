@@ -69,8 +69,7 @@ Day 5 show-and-tell:
 ## Products
 
 * [Community website](http://nescent.github.io/popgenInfo/)
-    * Hosted as Github Pages.
-    * [Source](http://github.com/NESCent/popgenInfo) is managed as a Github repository. Community contributions are through pull requests.
+    * Hosted as Github Pages. [Source](http://github.com/NESCent/popgenInfo) is managed as a Github repository. Community contributions are through pull requests.
     * Pull requests are automatically tested for successful rendering to HTML, and status is indicated on the pull request page (see NESCent/popgenInfo#14 for an example).
     * Website is automatically rebuilt and deployed through [continuous integration](https://circleci.com/gh/NESCent/popgenInfo/tree/master) upon every commit to the `master` branch. Current status is indicated as a status badge: [![Circle CI](https://circleci.com/gh/NESCent/popgenInfo/tree/master.svg?style=svg)](https://circleci.com/gh/NESCent/popgenInfo/tree/master)
 * [Docker image](https://registry.hub.docker.com/u/hlapp/rpopgen/) for a reproducible and transparent software environment for population genetics in R. 
