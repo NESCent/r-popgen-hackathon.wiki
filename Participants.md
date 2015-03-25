@@ -30,3 +30,4 @@ _Please add your name, affiliation, link to Github profile, and any other social
 * Allan Strand, Grice Marine Lab, College of Charleston, (http://linum.cofc.edu; [@stranda](https://github.com/stranda) on github)
 * Bob Verity [Imperial College, London, UK] (http://www.imperial.ac.uk/people/r.verity), [@github] (https://github.com/bobverity)
 * Liuyang Wang, Research Associate at Duke University, [@github] (https://github.com/lw157) ,[@email](mailto: wallacewly@gmail.com)
+* Arun Kalyanasundaram, [Institute for Software Research, Carnegie Mellon University] (http://www.isri.cmu.edu/), [@github] (https://github.com/arunk054), [@email](mailto:arunkaly@cs.cmu.edu)
