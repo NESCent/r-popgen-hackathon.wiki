@@ -6,13 +6,14 @@ Members:
 * Sean Hoban
 * Eric Archer
 * Libby Liggins
-* George Shirreff
 * Christian Parobek
 
 ## Goals
 Create an R package that guides users through the workflow of implementing simulations in population genetics questions. Create accompanying documentation that outlines the questions that simulations can address and discusses issues relevant to choice of initial parameters, simulator type, execution, and summary metrics.
 
 ## Status
+
+#### Status Updates During Hackathon
 
 Day 2:
 * Collected the kinds of things that people want to do with simulation.
@@ -30,6 +31,13 @@ Day 4:
 * Also working on the tail end - handling different types of statistics with suitable tests.
 * Working on showing distributions.
 
+
+#### Status Updates Post Hackathon:
+
+14 April 2015:  
+skeleSim now has it's own repo! It lives [here](https://github.com/christianparobek/skeleSim), for now. Development is ongoing, and our team hopes to meet again this July to continue development.
+
+
 ## Products
 
-* _products go here_
+This project now has it's own repo! It currently lives [here](https://github.com/christianparobek/skeleSim).
