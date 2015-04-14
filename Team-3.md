@@ -34,6 +34,9 @@ Day 4:
 
 #### Status Updates Post Hackathon:
 
+26 March 2015:  
+Group Tcon to discuss future directions. All members attended. Assigned tasks for continued development and settled on a consistent meeting time.
+
 14 April 2015:  
 skeleSim now has it's own repo! It lives [here](https://github.com/christianparobek/skeleSim), for now. Development is ongoing, and our team hopes to meet again this July to continue development.
 
