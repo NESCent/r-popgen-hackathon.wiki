@@ -43,4 +43,4 @@ skeleSim now has it's own repo! It lives [here](https://github.com/christianparo
 
 ## Products
 
-This project now has it's own repo! It currently lives [here](https://github.com/christianparobek/skeleSim).
+* R code in [skeleSim repository](https://github.com/christianparobek/skeleSim)
